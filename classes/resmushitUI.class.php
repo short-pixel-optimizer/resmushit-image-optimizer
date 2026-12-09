@@ -447,7 +447,6 @@ Class reSmushitUI {
 			curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 0);
 			curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, 0);
 			$data_raw = curl_exec($ch);
-			curl_close($ch);
 			$data = json_decode($data_raw);
 		} else {
 			$data = [];

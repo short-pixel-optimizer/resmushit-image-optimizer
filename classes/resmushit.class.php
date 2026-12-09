@@ -97,7 +97,6 @@ Class reSmushit {
 		curl_setopt($ch, CURLOPT_POSTFIELDS, $arg);
 
 		$data = curl_exec($ch);
-		curl_close($ch);
 
 		$json = json_decode($data);
 		if($json){
@@ -112,7 +111,6 @@ Class reSmushit {
 					curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 0);
 					curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, 0);
 					$data = curl_exec($ch);
-					curl_close($ch);
 				}
 				if ($data) {
 					if($is_original && get_option('resmushit_remove_unsmushed') == 0){
