@@ -10,7 +10,7 @@
  * Plugin Name:       reSmush.it Image Optimizer
  * Plugin URI:        https://wordpress.org/plugins/resmushit-image-optimizer/
  * Description:       100% Free Image Optimizer and Compressor plugin. Fast JPEG/PNG and GIF compression.
- * Version:           1.0.6
+ * Version:           1.0.7
  * Timestamp:         2026.05.19
  * Author:            reSmush.it
  * Author URI:        https://resmush.it
@@ -20,11 +20,13 @@
  * GitHub Plugin URI: https://github.com/short-pixel-optimizer/resmushit-image-optimizer
  * Domain Path:       /languages
  * Text Domain:	      resmushit-image-optimizer
+ * Requires at least: 4.0
+ * Requires PHP:      7.4
  */
 
 require('resmushit.inc.php');
 
-define( 'RESMUSH_PLUGIN_VERSION', '1.0.6');
+define( 'RESMUSH_PLUGIN_VERSION', '1.0.7');
 define( 'RESMUSH_PLUGIN_FILE', __FILE__ );
 define( 'RESMUSH_PLUGIN_PATH', plugin_dir_path(__FILE__) );
 
